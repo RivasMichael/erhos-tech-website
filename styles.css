@@ -1348,6 +1348,20 @@ p { line-height: 1.7; font-size: 1.08rem; }
   .services-grid  { grid-template-columns: 1fr; }
   .proyectos-grid { grid-template-columns: 1fr; }
 
+  /* Proceso preview */
+  .steps-track {
+    padding: 20px 0;
+    margin-bottom: 32px;
+  }
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .step-label {
+    white-space: normal;
+    width: 100%;
+  }
+
   /* Steps row */
   .steps-row { flex-direction: column; align-items: center; }
   .step-arrow { transform: rotate(90deg); }
