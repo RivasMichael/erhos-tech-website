@@ -1353,9 +1353,17 @@ p { line-height: 1.7; font-size: 1.08rem; }
   .step-arrow { transform: rotate(90deg); }
 
   /* Proceso */
-  .proceso-step { grid-template-columns: 1fr; gap: 16px; }
-  .proceso-num { font-size: 3.5rem; text-align: left; position: static; }
-  .proceso-connector { margin: 0 0 0 24px; }
+  .proceso-step { grid-template-columns: 1fr; gap: 12px; }
+  .proceso-num { font-size: 2.8rem; text-align: left; position: static; }
+  .proceso-body {
+    padding: 20px 18px;
+    width: 100%;
+  }
+  .proceso-body h3 { font-size: 1.35rem; }
+  .proceso-body p { font-size: 0.95rem; }
+  .proceso-list { gap: 8px; }
+  .proceso-list li { font-size: 0.84rem; }
+  .proceso-connector { margin: 0 0 0 18px; height: 30px; }
 
   /* About visual */
   .about-visual { display: none; }
