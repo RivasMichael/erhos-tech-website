@@ -1306,6 +1306,10 @@ p { line-height: 1.7; font-size: 1.08rem; }
    RESPONSIVE — Mobile
 ════════════════════════════════════════════ */
 @media (max-width: 640px) {
+  .nav-container {
+    padding: 0 10px;
+  }
+
   /* Nav */
   .nav-links {
     display: none;
@@ -1326,7 +1330,18 @@ p { line-height: 1.7; font-size: 1.08rem; }
   .hamburger { display: flex; }
 
   /* Hero */
+  .slide-content {
+    padding: 0 14px;
+  }
+  .slide-sub {
+    max-width: 100%;
+    font-size: 1rem;
+  }
   .slide-btns { flex-direction: column; align-items: flex-start; }
+  .slide-btns .btn-primary,
+  .slide-btns .btn-ghost {
+    width: fit-content;
+  }
   .carousel-btn { display: none; }
 
   /* Services */
