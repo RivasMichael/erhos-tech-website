@@ -1118,7 +1118,7 @@ p { line-height: 1.7; font-size: 1.08rem; }
   margin-bottom: 20px;
   transition: opacity var(--transition), transform var(--transition);
 }
-.whatsapp-big:hover { opacity: 0.92; transform: translateY(-2px); }
+#whatsapp { scroll-margin-top: 86px; }
 .whatsapp-big .fab { font-size: 2rem; flex-shrink: 0; }
 .whatsapp-big span { font-size: 0.78rem; font-weight: 500; opacity: 0.85; display: block; }
 .whatsapp-big strong { font-size: 1.2rem; display: block; }

@@ -238,14 +238,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ══════════════════════════════════════
      7. FORMULARIO DE CONTACTO
-        → Redirige a WhatsApp con el mensaje
+        → Abre un borrador de correo con el mensaje
   ══════════════════════════════════════ */
   const sendBtn = document.getElementById('sendBtn');
 
   if (sendBtn) {
     sendBtn.addEventListener('click', () => {
       const nombre   = (document.getElementById('nombre')?.value || '').trim();
-      const email    = (document.getElementById('email')?.value || '').trim();
       const servicio = (document.getElementById('servicio')?.value || '').trim();
       const mensaje  = (document.getElementById('mensaje')?.value || '').trim();
 
@@ -259,14 +258,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Construye el mensaje para WhatsApp
-      let wa = `Hola, soy ${nombre}`;
-      if (email)    wa += ` (${email})`;
-      if (servicio) wa += `.\nServicio de interés: ${servicio}`;
-      if (mensaje)  wa += `.\n\nMensaje: ${mensaje}`;
-
-      const url = `https://wa.me/51960118562?text=${encodeURIComponent(wa)}`;
-      window.open(url, '_blank');
+      const asunto = servicio || 'Consulta para ErhosTech';
+      const cuerpo = `Hola, soy ${nombre}.\n\n${mensaje}`;
+      window.location.href = `mailto:erhos1402@gmail.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
     });
   }
 
