@@ -19,6 +19,9 @@
 .university-catalog .university-card p { flex: 1; }
 .university-card h3 { margin-bottom: 12px; }
 .university-card .btn-primary { margin-top: 20px; }
+.ia-catalog + .ia-catalog { padding-top: 0; }
+.ia-catalog > p { margin-bottom: 20px; }
+.ia-resource-list { display: grid; gap: 8px; }
 .study-layout {
   display: grid;
   grid-template-columns: 225px minmax(0, 1fr);

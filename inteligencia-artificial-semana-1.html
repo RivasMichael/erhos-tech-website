@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fundamentos de Python" />
+  <title>Semana 1 · Inteligencia Artificial | Erhos Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/universitaria.css" />
+</head>
+<body>
+
+  <header id="header">
+    <nav class="nav-container">
+      <a href="/" class="logo">
+        <img src="img/logo.png" alt="Erhos logo" class="logo-img">
+        <span class="logo-red">ERHOS</span><span class="logo-white">TECH</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/" class="nav-link">Inicio</a></li>
+        <li><a href="sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="proceso" class="nav-link">Proceso</a></li>
+        <li><a href="proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="/ayuda-universitaria.html" class="nav-link active" aria-current="page">Ayuda universitaria</a></li>
+        <li><a href="contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/51960118562" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Escribir
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="university">
+    <section class="page-hero">
+      <div class="container">
+        <a class="study-back" href="/cuaderno-inteligencia-artificial.html">← Inteligencia Artificial</a>
+        <h1>Semana <em>1</em></h1>
+        <p>Fundamentos de Python</p>
+      </div>
+    </section>
+    <div class="container study-layout">
+      <nav class="study-index" aria-label="Índice de la semana">
+        <h2>Contenido</h2>
+        <ol>
+          <li><a href="#python">Fundamentos de Python</a></li>
+        </ol>
+      </nav>
+      <div class="study-lessons">
+        <section class="study-section" id="python"><h2>Fundamentos de Python</h2>
+<h3>Variables, contadores y acumuladores</h3>
+<p>Una variable almacena un valor. Un contador registra cuántas veces sucede algo; un acumulador suma cantidades que pueden variar.</p>
+<pre><code class="language-python">contador = 0
+puntos = 0
+contador += 1
+puntos += 50
+</code></pre>
+<h3>Operadores</h3>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table>
+<thead>
+<tr>
+  <th>Operador</th>
+  <th>Significado</th>
+  <th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>+</code>, <code>-</code>, <code>*</code>, <code>/</code></td>
+  <td>Aritmética</td>
+  <td><code>50 * 2</code></td>
+</tr>
+<tr>
+  <td><code>%</code></td>
+  <td>Residuo de división</td>
+  <td><code>13 % 10 == 3</code></td>
+</tr>
+<tr>
+  <td><code>==</code></td>
+  <td>Igualdad</td>
+  <td><code>cont == 2</code></td>
+</tr>
+<tr>
+  <td><code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code></td>
+  <td>Comparación</td>
+  <td><code>i &lt; 50</code></td>
+</tr>
+<tr>
+  <td><code>and</code>, <code>or</code></td>
+  <td>Ambas / al menos una condición</td>
+  <td><code>i in a and i in b</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><code>i % 5 == 0</code> identifica múltiplos de 5; <code>i % 10 == 3</code> identifica números terminados en 3; <code>i % 100</code> obtiene las últimas dos cifras de un entero no negativo. <code>%</code> no es porcentaje.</p>
+<h3>Condicionales e indentación</h3>
+<pre><code class="language-python">if i % 5 == 0:
+    puntos += 50
+elif i % 10 == 3:
+    puntos -= 20
+else:
+    puntos += 10
+</code></pre>
+<p>Python utiliza <code>elif</code>, no <code>else if</code>. Indentar cada bloque con cuatro espacios. Las ramas son mutuamente excluyentes.</p>
+<h3>Bucles</h3>
+<p><code>range(1, 101)</code> recorre 1 a 100; el extremo superior se excluye. <code>range(1, 10001)</code> recorre las 10 000 imágenes.</p>
+<p><code>for</code> es conveniente cuando se conoce el recorrido; <code>while</code> cuando la continuación depende de una condición. <code>break</code> termina el bucle inmediatamente. Un bucle anidado ejecuta el interior por cada iteración exterior.</p>
+<h3>Listas</h3>
+<pre><code class="language-python">numeros = [1, 2, 3, 5, 8, 13]
+len(numeros)  # 6
+numeros[0]    # 1
+numeros[-1]   # 13
+numeros[-2]   # 8
+numeros.append(21)
+5 in numeros  # True
+7 not in numeros  # True
+</code></pre>
+<p><code>len()</code> cuenta elementos, no devuelve el último valor. Los índices empiezan en cero.</p>
+<p><a class="study-link" href="/inteligencia-artificial-control-1.html#ejercicio-python">Practicar este tema →</a></p></section>
+        <p><a class="btn-primary" href="/inteligencia-artificial-control-1.html#robot">Aplicar Python al robot explorador</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo"><span class="logo-red">ERHOS</span><span class="logo-white">TECH</span></span>
+          <p>Soluciones tecnológicas a medida para emprendedores y empresas en Lima, Perú.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@erhostech" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/51960118562" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="sobre-mi">Sobre mí</a></li>
+            <li><a href="proceso">Proceso</a></li>
+            <li><a href="proyectos">Proyectos</a></li>
+            <li><a href="contacto">Contacto</a></li>
+            <li><a href="politica-privacidad">Política de privacidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto directo</h4>
+          <a href="https://wa.me/51960118562" target="_blank"><i class="fab fa-whatsapp"></i> +51 960 118 562</a>
+          <a href="https://www.tiktok.com/@erhostech" target="_blank"><i class="fab fa-tiktok"></i> @ErhosTech</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Erhos Tech · Lima, Perú · Todos los derechos reservados</p>
+        <a href="politica-privacidad">Política de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
