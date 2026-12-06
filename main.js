@@ -240,6 +240,19 @@ document.addEventListener('DOMContentLoaded', () => {
      7. FORMULARIO DE CONTACTO
         → Abre un borrador de correo con el mensaje
   ══════════════════════════════════════ */
+  const copyWhatsAppUser = document.getElementById('copyWhatsAppUser');
+  if (copyWhatsAppUser) {
+    const status = document.getElementById('copyWhatsAppStatus');
+    copyWhatsAppUser.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(copyWhatsAppUser.dataset.username);
+        status.textContent = 'Usuario copiado. Pégalo en el buscador de WhatsApp.';
+      } catch {
+        status.textContent = 'No se pudo copiar el usuario. Puedes escribirnos por correo.';
+      }
+    });
+  }
+
   const sendBtn = document.getElementById('sendBtn');
 
   if (sendBtn) {
