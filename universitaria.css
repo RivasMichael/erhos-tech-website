@@ -10,7 +10,13 @@
   border-radius: var(--radius);
   background: var(--blanco);
 }
-.university-catalog .university-card { max-width: 580px; box-shadow: var(--shadow); }
+.university-courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+.university-catalog .university-card { display: flex; flex-direction: column; align-items: flex-start; box-shadow: var(--shadow); }
+.university-catalog .university-card p { flex: 1; }
 .university-card h3 { margin-bottom: 12px; }
 .university-card .btn-primary { margin-top: 20px; }
 .study-layout {
@@ -108,6 +114,15 @@
 .practice-card label { display: block; margin-top: 12px; }
 .practice-card textarea { width: 100%; resize: vertical; }
 .practice-check input { accent-color: var(--rojo-dark); }
+.english-activity ol { padding-left: 1.5rem; }
+.english-activity li { margin-bottom: 14px; }
+.english-activity label, .english-checklist label { display: block; }
+.english-activity :is(input, select) { max-width: 100%; }
+.english-activity li[data-answer="correct"] { color: var(--texto); font-weight: 700; }
+.english-activity li[data-answer="incorrect"] { color: var(--rojo-dark); }
+.english-answer-feedback { display: block; margin-top: 4px; }
+.english-checklist label { margin-top: 8px; }
+.english-checklist input { accent-color: var(--rojo-dark); }
 @media (max-width: 760px) {
   .study-layout { grid-template-columns: minmax(0, 1fr); }
   .study-index { position: static; }
