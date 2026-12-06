@@ -1305,7 +1305,7 @@ p { line-height: 1.7; font-size: 1.08rem; }
 /* ════════════════════════════════════════════
    RESPONSIVE — Mobile
 ════════════════════════════════════════════ */
-@media (max-width: 640px) {
+@media (max-width: 980px) {
   .nav-container {
     padding: 0 10px;
   }
@@ -1324,11 +1324,14 @@ p { line-height: 1.7; font-size: 1.08rem; }
     z-index: 999;
   }
   .nav-links.open { display: flex; }
-  .nav-link { padding: 14px 24px; border-radius: 0; }
+  .nav-link { display: block; padding: 10px 24px; border-radius: 0; }
+  .nav-links { max-height: calc(100dvh - 68px); overflow-y: auto; }
 
   .btn-whatsapp { display: none; }
   .hamburger { display: flex; }
+}
 
+@media (max-width: 640px) {
   /* Hero */
   .slide-content {
     padding: 0 14px;

@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cuaderno universitario con Python, Fibonacci, conjuntos y ejercicios del Control 1 de Inteligencia Artificial." />
+  <title>Cuaderno de Inteligencia Artificial | Erhos Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/universitaria.css" />
+</head>
+<body>
+
+  <header id="header">
+    <nav class="nav-container">
+      <a href="/" class="logo">
+        <img src="img/logo.png" alt="Erhos logo" class="logo-img">
+        <span class="logo-red">ERHOS</span><span class="logo-white">TECH</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/" class="nav-link">Inicio</a></li>
+        <li><a href="sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="proceso" class="nav-link">Proceso</a></li>
+        <li><a href="proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="/ayuda-universitaria.html" class="nav-link active" aria-current="page">Ayuda universitaria</a></li>
+        <li><a href="contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/51960118562" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Escribir
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="university">
+
+    <section class="page-hero">
+      <div class="container">
+        <a class="study-back" href="/ayuda-universitaria.html">← Ayuda universitaria</a>
+        <h1>Inteligencia <em>Artificial</em></h1>
+        <p>Cuaderno de aprendizaje basado en el Control 1 de Inteligencia Artificial 2026-II y su conversación de resolución.</p>
+      </div>
+    </section>
+    <div class="container study-layout">
+      <nav class="study-index" aria-label="Índice del cuaderno">
+        <h2>Contenido</h2>
+        <ol><li><a href="#python">Fundamentos de Python</a></li>
+<li><a href="#robot">Robot explorador</a></li>
+<li><a href="#primos">Números primos</a></li>
+<li><a href="#fibonacci">Fibonacci</a></li>
+<li><a href="#conjuntos">Conjuntos</a></li>
+<li><a href="#clasificador">Clasificador de gatos</a></li>
+<li><a href="#apuntes">Apuntes complementarios</a></li>
+<li><a href="#practica">Práctica y seguimiento</a></li></ol>
+      </nav>
+      <div class="study-lessons">
+        <section class="study-section" id="python"><h2>Fundamentos de Python</h2>
+<h3>Variables, contadores y acumuladores</h3>
+<p>Una variable almacena un valor. Un contador registra cuántas veces sucede algo; un acumulador suma cantidades que pueden variar.</p>
+<pre><code class="language-python">contador = 0
+puntos = 0
+contador += 1
+puntos += 50
+</code></pre>
+<h3>Operadores</h3>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table>
+<thead>
+<tr>
+  <th>Operador</th>
+  <th>Significado</th>
+  <th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>+</code>, <code>-</code>, <code>*</code>, <code>/</code></td>
+  <td>Aritmética</td>
+  <td><code>50 * 2</code></td>
+</tr>
+<tr>
+  <td><code>%</code></td>
+  <td>Residuo de división</td>
+  <td><code>13 % 10 == 3</code></td>
+</tr>
+<tr>
+  <td><code>==</code></td>
+  <td>Igualdad</td>
+  <td><code>cont == 2</code></td>
+</tr>
+<tr>
+  <td><code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code></td>
+  <td>Comparación</td>
+  <td><code>i &lt; 50</code></td>
+</tr>
+<tr>
+  <td><code>and</code>, <code>or</code></td>
+  <td>Ambas / al menos una condición</td>
+  <td><code>i in a and i in b</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><code>i % 5 == 0</code> identifica múltiplos de 5; <code>i % 10 == 3</code> identifica números terminados en 3; <code>i % 100</code> obtiene las últimas dos cifras de un entero no negativo. <code>%</code> no es porcentaje.</p>
+<h3>Condicionales e indentación</h3>
+<pre><code class="language-python">if i % 5 == 0:
+    puntos += 50
+elif i % 10 == 3:
+    puntos -= 20
+else:
+    puntos += 10
+</code></pre>
+<p>Python utiliza <code>elif</code>, no <code>else if</code>. Indentar cada bloque con cuatro espacios. Las ramas son mutuamente excluyentes.</p>
+<h3>Bucles</h3>
+<p><code>range(1, 101)</code> recorre 1 a 100; el extremo superior se excluye. <code>range(1, 10001)</code> recorre las 10 000 imágenes.</p>
+<p><code>for</code> es conveniente cuando se conoce el recorrido; <code>while</code> cuando la continuación depende de una condición. <code>break</code> termina el bucle inmediatamente. Un bucle anidado ejecuta el interior por cada iteración exterior.</p>
+<h3>Listas</h3>
+<pre><code class="language-python">numeros = [1, 2, 3, 5, 8, 13]
+len(numeros)  # 6
+numeros[0]    # 1
+numeros[-1]   # 13
+numeros[-2]   # 8
+numeros.append(21)
+5 in numeros  # True
+7 not in numeros  # True
+</code></pre>
+<p><code>len()</code> cuenta elementos, no devuelve el último valor. Los índices empiezan en cero.</p>
+<p><a class="study-link" href="#ejercicio-python">Practicar este tema →</a></p></section>
+<section class="study-section" id="robot"><h2>Control 1 — Pregunta 1: El robot explorador (2.5 puntos)</h2>
+<h3>Enunciado reconstruido fielmente</h3>
+<p>Un robot recorre 100 niveles, numerados del 1 al 100. Si el nivel es múltiplo de 5 gana 50 puntos; si termina en 3 pierde 20 puntos; en otro caso gana 10 puntos. Desde el nivel 50 inclusive se duplican los premios y penalizaciones. Calcular puntaje total y cantidades de niveles de recompensa, trampa y camino normal.</p>
+<details><summary>Solución basada en el planteamiento del estudiante</summary><pre><code class="language-python">puntos = 0
+trampa = 0
+cont_puntos = 0
+cont_trampas = 0
+cont_puntos_n = 0
+
+for i in range(1, 101):
+    if i % 5 == 0:
+        cont_puntos += 1
+        if i &lt; 50:
+            puntos += 50
+        else:
+            puntos += 100
+    elif i % 10 == 3:
+        cont_trampas += 1
+        if i &lt; 50:
+            trampa -= 20
+        else:
+            trampa -= 40
+    else:
+        cont_puntos_n += 1
+        if i &lt; 50:
+            puntos += 10
+        else:
+            puntos += 20
+
+print(puntos + trampa)
+print(cont_puntos, cont_trampas, cont_puntos_n)
+</code></pre></details>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table>
+<thead>
+<tr>
+  <th>Resultado</th>
+  <th style="text-align:right">Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Puntaje total</td>
+  <td style="text-align:right">2300</td>
+</tr>
+<tr>
+  <td>Recompensas</td>
+  <td style="text-align:right">20</td>
+</tr>
+<tr>
+  <td>Trampas</td>
+  <td style="text-align:right">10</td>
+</tr>
+<tr>
+  <td>Normales</td>
+  <td style="text-align:right">70</td>
+</tr>
+</tbody>
+</table></div>
+<p>Validación: recompensas 1550; trampas −300; normales 1050. Niveles 1–49: 700 puntos; 50–100: 1600 puntos. Los contadores suman 100.</p>
+<h3>Errores reales y correcciones</h3>
+<ul>
+<li>Usar <code>else if</code> en vez de <code>elif</code>.</li>
+<li>Confundir módulo con porcentaje o con extracción de cifras.</li>
+<li>Indentación incorrecta.</li>
+<li>Imprimir solo <code>puntos</code> (2600) sin incluir el acumulador negativo <code>trampa</code>. Como este ya es negativo, corresponde sumar <code>puntos + trampa</code>.</li>
+<li>El nivel 50 ya pertenece al tramo duplicado.</li>
+</ul>
+<p>Visualización propuesta: recorrido de niveles con contador de cada tipo y acumulador visible; destacar 3, 5, 49, 50 y 53. Ejercicio de práctica: cambiar el nivel de inicio del bonus y predecir qué cambia antes de ejecutar.</p>
+
+<div class="study-demo" id="robot-demo" data-enhancement hidden>
+  <h3>Recorre los 100 niveles</h3>
+  <div class="study-controls">
+    <label>Nivel <input id="robot-level" type="number" min="1" max="100" value="1"></label>
+    <label>Duplicar desde el nivel <input id="robot-bonus" type="number" min="1" max="100" value="50"></label>
+    <button type="button" id="robot-next">Avanzar un nivel</button>
+  </div>
+  <div class="study-controls" role="group" aria-label="Niveles de ejemplo">
+    <button type="button" data-level="3">3</button><button type="button" data-level="5">5</button>
+    <button type="button" data-level="49">49</button><button type="button" data-level="50">50</button>
+    <button type="button" data-level="53">53</button><button type="button" data-level="100">100</button>
+  </div>
+  <output id="robot-output" aria-live="polite"></output>
+</div><p><a class="study-link" href="#ejercicio-robot">Practicar este tema →</a></p></section>
+<section class="study-section" id="primos"><h2>Números primos</h2>
+<p>Un número primo tiene exactamente dos divisores positivos: 1 y él mismo. El 1 no es primo.</p>
+<pre><code class="language-python">primos = []
+for i in range(1, 10001):
+    cont = 0
+    for j in range(1, i+1):
+        if i % j == 0:
+            cont += 1
+    if cont == 2:
+        primos.append(i)
+</code></pre>
+<p>El estudiante originalmente usó <code>range(1,10001)</code> también en el bucle interior. Funciona, pero hace 100 millones de comprobaciones; limitar a <code>i+1</code> evita divisores imposibles. Esta versión sigue siendo deliberadamente básica.</p>
+<p>Ejemplo: 7 tiene divisores 1 y 7; 8 tiene 1, 2, 4 y 8. Hasta 10 000 existen 1229 primos. Ser primo por sí solo no implica ser un verdadero positivo del clasificador.</p>
+<p><a class="study-link" href="#ejercicio-primos">Practicar este tema →</a></p></section>
+<section class="study-section" id="fibonacci"><h2>Sucesión de Fibonacci</h2>
+<p>El control usa los términos distintos desde 1 y 2: 1, 2, 3, 5, 8, 13, 21... Cada nuevo término es la suma de los dos anteriores.</p>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table>
+<thead>
+<tr>
+  <th style="text-align:right">Iteración</th>
+  <th style="text-align:right">a</th>
+  <th style="text-align:right">b</th>
+  <th style="text-align:right">c = a+b</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">3</td>
+</tr>
+<tr>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">2</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">5</td>
+</tr>
+<tr>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">3</td>
+  <td style="text-align:right">5</td>
+  <td style="text-align:right">8</td>
+</tr>
+<tr>
+  <td style="text-align:right">4</td>
+  <td style="text-align:right">5</td>
+  <td style="text-align:right">8</td>
+  <td style="text-align:right">13</td>
+</tr>
+</tbody>
+</table></div>
+<p>Después de calcular <code>c</code>, actualizar <code>a = b</code> y <code>b = c</code>.</p>
+<h3>Versión elegida por el estudiante: for y break</h3>
+<pre><code class="language-python">a = 1
+b = 2
+fibonacci = [1, 2]
+for k in range(1, 10001):
+    c = a+b
+    if 10000 &lt; c:
+        break
+    fibonacci.append(c)
+    a = b
+    b = c
+</code></pre>
+<h3>Alternativa con while</h3>
+<pre><code class="language-python">a = 1
+b = 2
+fibonacci = [1, 2]
+while a+b &lt;= 10000:
+    c = a+b
+    fibonacci.append(c)
+    a = b
+    b = c
+</code></pre>
+<p>Ambas producen los mismos 19 valores: <code>[1,2,3,5,8,13,21,34,55,89,144,233,377,610,987,1597,2584,4181,6765]</code>.</p>
+<p>Errores reales: generar 10 000 términos en lugar de valores hasta 10 000; colocar <code>break</code> después de <code>append</code>, lo que incorpora 10946; confundir longitud con valor. El estudiante preguntó por qué usar while si for también funciona: ambos sirven, siempre que se controle correctamente el límite.</p>
+
+<div class="study-demo" data-enhancement hidden>
+  <h3>Sigue los valores de a, b y c</h3>
+  <div class="variable-flow" aria-live="polite" id="fib-output"></div>
+  <div class="study-controls">
+    <button type="button" id="fib-next">Siguiente iteración</button>
+    <button type="button" id="fib-reset">Reiniciar</button>
+  </div>
+</div><p><a class="study-link" href="#ejercicio-fibonacci">Practicar este tema →</a></p></section>
+<section class="study-section" id="conjuntos"><h2>Conjuntos</h2>
+<p><code>set()</code> convierte una colección en conjunto de elementos únicos. No calcula por sí solo la intersección. No garantiza el orden de presentación.</p>
+<pre><code class="language-python">a = [1, 2, 3, 4]
+b = [3, 4, 5, 6]
+set(a) &amp; set(b)  # {3, 4}
+set(a) | set(b)  # {1, 2, 3, 4, 5, 6}
+set(a) - set(b)  # {1, 2}
+set(a) ^ set(b)  # {1, 2, 5, 6}
+</code></pre>
+<p>Alternativas: <code>set(a).intersection(b)</code> y <code>set(a).union(b)</code>. Intersección manual: recorrer a y añadir cada elemento que esté en b (si hay duplicados, este método puede repetirlos).</p>
+<p>Visualización propuesta: diagrama de Venn que permita alternar intersección, unión, diferencia y complemento respecto de un universo explícito.</p>
+
+<div class="study-demo" data-enhancement hidden>
+  <h3>Explora el diagrama de Venn</h3>
+  <label>Operación
+    <select id="venn-operation">
+      <option value="intersection">Intersección A ∩ B</option>
+      <option value="union">Unión A ∪ B</option>
+      <option value="difference">Diferencia A − B</option>
+      <option value="complement">Complemento de la unión</option>
+    </select>
+  </label>
+  <div class="venn" aria-hidden="true">
+    <span class="venn-universe-label">Universo U</span><span class="venn-a">A</span><span class="venn-b">B</span>
+    <span data-region="a">1, 2</span><span data-region="both">3, 4</span>
+    <span data-region="b">5, 6</span><span data-region="outside">7, 8</span>
+  </div>
+  <p>U = {1, 2, 3, 4, 5, 6, 7, 8}</p>
+  <output id="venn-output" aria-live="polite"></output>
+</div><p><a class="study-link" href="#ejercicio-conjuntos">Practicar este tema →</a></p></section>
+<section class="study-section" id="clasificador"><h2>Control 1 — Pregunta 2: El clasificador de gatos (2.5 puntos)</h2>
+<h3>Enunciado reconstruido fielmente</h3>
+<p>Evaluar 10 000 imágenes numeradas del 1 al 10 000. En realidad una imagen contiene un gato si su número es primo. La IA predice gato si el número pertenece a Fibonacci. Recorrer secuencialmente las imágenes y calcular TP, TN y accuracy.</p>
+<h3>Conceptos</h3>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table>
+<thead>
+<tr>
+  <th>Realidad</th>
+  <th>Predicción</th>
+  <th>Clasificación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Primo</td>
+  <td>Fibonacci</td>
+  <td>TP: verdadero positivo</td>
+</tr>
+<tr>
+  <td>No primo</td>
+  <td>No Fibonacci</td>
+  <td>TN: verdadero negativo</td>
+</tr>
+<tr>
+  <td>No primo</td>
+  <td>Fibonacci</td>
+  <td>FP: falso positivo</td>
+</tr>
+<tr>
+  <td>Primo</td>
+  <td>No Fibonacci</td>
+  <td>FN: falso negativo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Accuracy = (TP + TN) / Total.</p>
+<h3>Ejemplo manual: 10 imágenes</h3>
+<p>Primos = [2,3,5,7]; Fibonacci = [1,2,3,5,8].</p>
+<div class="study-table" tabindex="0" role="group" aria-label="Tabla de referencia"><table id="classifier-table">
+<thead>
+<tr>
+  <th style="text-align:right">Imagen</th>
+  <th>Primo</th>
+  <th>Fibonacci</th>
+  <th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:right">1</td>
+  <td>No</td>
+  <td>Sí</td>
+  <td>FP</td>
+</tr>
+<tr>
+  <td style="text-align:right">2</td>
+  <td>Sí</td>
+  <td>Sí</td>
+  <td>TP</td>
+</tr>
+<tr>
+  <td style="text-align:right">3</td>
+  <td>Sí</td>
+  <td>Sí</td>
+  <td>TP</td>
+</tr>
+<tr>
+  <td style="text-align:right">4</td>
+  <td>No</td>
+  <td>No</td>
+  <td>TN</td>
+</tr>
+<tr>
+  <td style="text-align:right">5</td>
+  <td>Sí</td>
+  <td>Sí</td>
+  <td>TP</td>
+</tr>
+<tr>
+  <td style="text-align:right">6</td>
+  <td>No</td>
+  <td>No</td>
+  <td>TN</td>
+</tr>
+<tr>
+  <td style="text-align:right">7</td>
+  <td>Sí</td>
+  <td>No</td>
+  <td>FN</td>
+</tr>
+<tr>
+  <td style="text-align:right">8</td>
+  <td>No</td>
+  <td>Sí</td>
+  <td>FP</td>
+</tr>
+<tr>
+  <td style="text-align:right">9</td>
+  <td>No</td>
+  <td>No</td>
+  <td>TN</td>
+</tr>
+<tr>
+  <td style="text-align:right">10</td>
+  <td>No</td>
+  <td>No</td>
+  <td>TN</td>
+</tr>
+</tbody>
+</table></div>
+<p>TP=3, TN=4, FP=2, FN=1; accuracy=0.7.</p>
+<h3>Duda central del estudiante: ¿por qué TN no es total menos intersección?</h3>
+<p>La intersección contiene únicamente TP. Al restarla del total quedan TN, FP y FN. En el ejemplo, 10−3=7 incluye 1,7,8, que son errores. La unión contiene [1,2,3,5,7,8], es decir TP, FP y FN. Al restar la unión quedan solamente 4,6,9,10: TN=4. La unión no es una exigencia del profesor, sino una herramienta de cálculo.</p>
+<details><summary>Solución final del estudiante (conjuntos)</summary><p>Utilizar las listas <code>primos</code> y <code>fibonacci</code> generadas en los módulos 3 y 4.</p>
+<pre><code class="language-python">limpio = set(fibonacci) &amp; set(primos)
+union = set(fibonacci) | set(primos)
+total_r = len(limpio)
+total_n = 10000 - len(union)
+accuracy = (total_r + total_n) / 10000
+print(limpio)
+print('Cantidad de true positive', total_r)
+print('Cantidad de true negative', total_n)
+print('Accuracy', accuracy)
+</code></pre></details>
+<details><summary>Alternativa que recorre secuencialmente cada imagen, tal como pide el enunciado</summary><pre><code class="language-python">total_r = 0
+total_n = 0
+for i in range(1, 10001):
+    if i in primos and i in fibonacci:
+        total_r += 1
+    elif i not in primos and i not in fibonacci:
+        total_n += 1
+accuracy = (total_r + total_n) / 10000
+</code></pre></details>
+<h3>Resultados verificados por la salida del estudiante</h3>
+<p>TP: 7 (2,3,5,13,89,233,1597). TN: 8759. Accuracy: 0.8766 = 87.66%. Como comprobación adicional: FP=12, FN=1222. Los cuatro valores suman 10 000.</p>
+<h3>Errores reales</h3>
+<ul>
+<li>Primera salida: TP=11230, TN=−1230, accuracy=1.0. Contó primos y términos Fibonacci y sumó sus cantidades, sin verificar coincidencias.</li>
+<li>Después calculó bien la intersección, pero usó <code>total_n = 10000 - len(limpio)</code>. Esto fuerza accuracy=1.0 al sumar una cantidad con su complemento.</li>
+<li>Corrección: usar el complemento de la unión o contar directamente los números ausentes de ambas listas.</li>
+<li>No pegar la salida de ejecución dentro del código Python.</li>
+</ul>
+<p><a class="study-link" href="#ejercicio-clasificador">Practicar este tema →</a></p></section>
+<section class="study-section" id="apuntes"><h2>Antecedentes de estudio recuperados (cronología semanal no confirmada)</h2>
+<p>Se recuperaron conversaciones anteriores sobre <code>float('inf')</code>, <code>float('-inf')</code>, <code>math.inf</code>; métodos de listas <code>append</code>, <code>clear</code>, <code>copy</code>, <code>extend</code>, <code>pop</code>, <code>remove</code>, <code>reverse</code>, <code>sort</code>; uso de <code>glob</code>, <code>open(...).read()</code>, <code>cv2.imread</code>, <code>pandas.read_excel</code>, <code>.upper()</code> y <code>help(str.upper)</code>. Estos apuntes complementan el estudio.</p>
+<p>También existe referencia a otro Control 1 estudiado en septiembre, sobre primos de Mersenne y rotación de dígitos. No confundirlo con el control del robot y los gatos. Su enunciado exacto no se ha recuperado íntegramente aquí, por lo que no debe reconstruirse como evaluación oficial.</p>
+</section>
+<section class="study-section" id="practica"><h2>Práctica y seguimiento</h2>
+
+<p>Estos seis ejercicios son de repaso. Marca cada concepto cuando puedas resolverlo y explicar el resultado.</p>
+<div data-progress hidden>
+  <label for="study-progress">Progreso en este navegador</label>
+  <progress id="study-progress" max="6" value="0"></progress>
+  <output id="study-count" aria-live="polite">0 de 6 conceptos</output>
+</div>
+<article class="university-card practice-card" id="ejercicio-python">
+  <h3>Fundamentos de Python</h3>
+  <p>Revisa estas tres líneas: <code>for i in range(1, 10):<br>if i % 5 == 0 or i % 10 == 3:<br>print(i)</code>. Corrige el rango y la indentación para revisar del 1 al 10. ¿Qué sale?</p>
+  <label for="attempt-python">Tu intento</label>
+  <textarea id="attempt-python" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>El límite final de range queda fuera. Cada bloque añade cuatro espacios.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> El rango original omite el 10 y la falta de indentación impide ejecutar el código.</p>
+    <p><strong>Solución.</strong> Usa <code>range(1, 11)</code>. Indenta el <code>if</code> con cuatro espacios y <code>print(i)</code> con ocho.</p>
+    <p><strong>Comprobación.</strong> La salida debe mostrar 3, 5 y 10, cada uno en su línea.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-python"> Puedo explicar este concepto</label>
+</article>
+<article class="university-card practice-card" id="ejercicio-robot">
+  <h3>Robot explorador</h3>
+  <p>Si la duplicación empieza en el nivel 51, predice el puntaje final y los tres contadores.</p>
+  <label for="attempt-robot">Tu intento</label>
+  <textarea id="attempt-robot" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>Compara solo el aporte del nivel 50.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> El umbral cambia el puntaje del nivel, pero su tipo depende del residuo. Si el acumulador de trampas ya es negativo, súmalo.</p>
+    <p><strong>Solución.</strong> El nivel 50 pasa de +100 a +50. El total queda en 2250, con 20 recompensas, 10 trampas y 70 caminos normales.</p>
+    <p><strong>Comprobación.</strong> Selecciona 51 y luego el nivel 100 en el simulador.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-robot"> Puedo explicar este concepto</label>
+</article>
+<article class="university-card practice-card" id="ejercicio-primos">
+  <h3>Números primos</h3>
+  <p>Escribe los divisores positivos de 1, 7 y 8. ¿Cuál es primo?</p>
+  <label for="attempt-primos">Tu intento</label>
+  <textarea id="attempt-primos" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>Cuenta divisores distintos, incluido el propio número.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> Para 1, el propio número y el divisor 1 coinciden. Enumerar más allá de cada número añade trabajo sin aportar divisores.</p>
+    <p><strong>Solución.</strong> 1 tiene {1}, 7 tiene {1, 7} y 8 tiene {1, 2, 4, 8}. Solo 7 es primo.</p>
+    <p><strong>Comprobación.</strong> Los conteos son 1, 2 y 4, respectivamente.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-primos"> Puedo explicar este concepto</label>
+</article>
+<article class="university-card practice-card" id="ejercicio-fibonacci">
+  <h3>Fibonacci</h3>
+  <p>Genera los términos hasta 100 con for y con while. ¿Qué error aparece si colocas break después de append?</p>
+  <label for="attempt-fibonacci">Tu intento</label>
+  <textarea id="attempt-fibonacci" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>Compara el siguiente término con 100 antes de guardarlo.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> El límite se aplica al valor de c. Si guardas c antes de revisar el límite, incorporas 144.</p>
+    <p><strong>Solución.</strong> En <code>for _ in range(100)</code>, calcula <code>c = a + b</code> y sal con <code>break</code> si <code>c &gt; 100</code>. Con <code>while a + b &lt;= 100</code>, calcula c dentro del bloque. En ambos, agrega c y actualiza a y b.</p>
+    <p><strong>Comprobación.</strong> Las dos variantes producen 1, 2, 3, 5, 8, 13, 21, 34, 55 y 89.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-fibonacci"> Puedo explicar este concepto</label>
+</article>
+<article class="university-card practice-card" id="ejercicio-conjuntos">
+  <h3>Conjuntos</h3>
+  <p>Para A = {1, 2, 3, 4} y B = {3, 4, 5, 6}, calcula la unión, la intersección y el complemento de la unión en U = {1, 2, 3, 4, 5, 6, 7, 8}.</p>
+  <label for="attempt-conjuntos">Tu intento</label>
+  <textarea id="attempt-conjuntos" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>Marca qué valores están en ambos conjuntos y cuáles quedan fuera de los dos.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> La unión incluye una sola vez cada valor compartido. El complemento depende del universo.</p>
+    <p><strong>Solución.</strong> Unión = {1, 2, 3, 4, 5, 6}. Intersección = {3, 4}. Complemento = {7, 8}.</p>
+    <p><strong>Comprobación.</strong> Comprueba los tres resultados con el diagrama.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-conjuntos"> Puedo explicar este concepto</label>
+</article>
+<article class="university-card practice-card" id="ejercicio-clasificador">
+  <h3>Clasificador de gatos</h3>
+  <p>Clasifica las imágenes 1 a 6 con las reglas de primos y Fibonacci. ¿Cuál es su accuracy y por qué no llega a 1?</p>
+  <label for="attempt-clasificador">Tu intento</label>
+  <textarea id="attempt-clasificador" rows="3"></textarea>
+  <details><summary>Ver pista</summary><p>Haz dos columnas de sí/no y cuenta las filas en las que coinciden.</p></details>
+  <details><summary>Ver solución y comprobación</summary>
+    <p><strong>Error frecuente.</strong> Restar solo TP del total deja también los errores. Accuracy cuenta los verdaderos positivos y negativos.</p>
+    <p><strong>Solución.</strong> Las clases son FP, TP, TP, TN, TP y TN. Accuracy = (3 + 2) / 6 = 83,33 % (redondeado).</p>
+    <p><strong>Comprobación.</strong> En la tabla de 10 imágenes, filtra por cada clase y comprueba las primeras seis.</p>
+  </details>
+  <label class="practice-check" data-enhancement hidden><input type="checkbox" id="done-clasificador"> Puedo explicar este concepto</label>
+</article></section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo"><span class="logo-red">ERHOS</span><span class="logo-white">TECH</span></span>
+          <p>Soluciones tecnológicas a medida para emprendedores y empresas en Lima, Perú.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@erhostech" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/51960118562" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="sobre-mi">Sobre mí</a></li>
+            <li><a href="proceso">Proceso</a></li>
+            <li><a href="proyectos">Proyectos</a></li>
+            <li><a href="contacto">Contacto</a></li>
+            <li><a href="politica-privacidad">Política de privacidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto directo</h4>
+          <a href="https://wa.me/51960118562" target="_blank"><i class="fab fa-whatsapp"></i> +51 960 118 562</a>
+          <a href="https://www.tiktok.com/@erhostech" target="_blank"><i class="fab fa-tiktok"></i> @ErhosTech</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Erhos Tech · Lima, Perú · Todos los derechos reservados</p>
+        <a href="politica-privacidad">Política de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="/cuaderno-ia.js" defer></script>
+</body>
+</html>
