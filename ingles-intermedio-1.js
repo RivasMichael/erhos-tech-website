@@ -5,6 +5,7 @@ const exerciseAnswers = {
 
 Object.entries(exerciseAnswers).forEach(([exercise, answers]) => {
   const button = document.getElementById(exercise + '-check');
+  if (!button) return;
   const result = document.getElementById(exercise + '-result');
   const fields = answers.map((_, index) => document.getElementById(exercise + '-' + (index + 1)));
 
