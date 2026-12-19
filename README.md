@@ -1,6 +1,6 @@
 # ERHOS TECHNOLOGY — Sitio Web Corporativo
 
-Sitio web estático para **Erhos Technology**, una consultora tecnológica peruana que ofrece soluciones digitales a emprendedores y PYMEs. Incluye servicios, proyectos y contacto por correo o por nombre de usuario de WhatsApp.
+Sitio web estático para **Erhos Technology**, una consultora tecnológica peruana que ofrece soluciones digitales a emprendedores y PYMEs. Incluye servicios, proyectos y contacto por correo electrónico.
 
 ---
 
@@ -17,7 +17,7 @@ Sitio web estático para **Erhos Technology**, una consultora tecnológica perua
 
 ## Descripción
 
-**Erhos Technology** es una empresa de desarrollo de software y consultoría digital con sede en Perú. Este sitio tiene como objetivo presentar la marca, sus servicios, proceso de trabajo y proyectos del portafolio, facilitando el contacto directo con potenciales clientes a través de WhatsApp.
+**Erhos Technology** es una empresa de desarrollo de software y consultoría digital con sede en Perú. Este sitio tiene como objetivo presentar la marca, sus servicios, proceso de trabajo y proyectos del portafolio, facilitando el contacto directo con potenciales clientes por correo electrónico.
 
 El sitio está completamente en español, es responsive (móvil, tablet y desktop) y no requiere ningún backend ni proceso de compilación.
 
