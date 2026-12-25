@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Curso de Tableau de Erhos Tech. Crea visualizaciones desde el navegador con Tableau Public." />
+  <title>Curso de Tableau | Erhos Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="/universitaria.css" />
+<style>.study-section ol{padding-left:1.5rem;margin-top:1rem;list-style:decimal}.study-section li{margin-bottom:.5rem}.study-section{overflow-wrap:anywhere}</style></head>
+<body>
+
+  <header id="header">
+    <nav class="nav-container">
+      <a href="/" class="logo">
+        <img src="img/logo.png" alt="Erhos logo" class="logo-img">
+        <span class="logo-red">ERHOS</span><span class="logo-white">TECH</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/" class="nav-link">Inicio</a></li>
+        <li><a href="sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="proceso" class="nav-link">Proceso</a></li>
+        <li><a href="proyectos" class="nav-link">Proyectos</a></li>
+        <li><a href="/ayuda-universitaria.html" class="nav-link active">Ayuda universitaria</a></li>
+        <li><a href="contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <a href="/contacto.html#whatsapp" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Escribir
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="university">
+    <section class="page-hero">
+      <div class="container">
+        <a href="/ayuda-universitaria.html#courses">Volver a cursos disponibles</a>
+        <h1>Curso de <em>Tableau</em></h1>
+        <p>Accidentes de tránsito en el Perú · 2019–2026</p>
+      </div>
+    </section>
+<div class="container study-layout"><nav class="study-index" aria-label="Temario"><h2>Temario</h2><ol><li><a href="#tema-1">Introducción</a></li>
+<li><a href="#tema-2">Conexión a la fuente de datos</a></li>
+<li><a href="#tema-3">Conceptos básicos de Tableau</a></li>
+<li><a href="#tema-4">Hoja 1: Evolución anual de accidentes</a></li>
+<li><a href="#tema-5">Hoja 2: Top 10 tipos de accidentes</a></li>
+<li><a href="#tema-6">Hoja 3: Top 5 causas de accidentes</a></li>
+<li><a href="#tema-7">Creación de indicadores KPI</a></li>
+<li><a href="#tema-8">Construcción del dashboard</a></li>
+<li><a href="#tema-9">Interactividad básica: usar el gráfico anual como filtro</a></li>
+<li><a href="#tema-10">Guardar y publicar en Tableau Public</a></li></ol></nav><article style="min-width:0"><section class="study-section" id="tema-1"><h2>1. Introducción</h2>
+<div class="ia-control-actions"><a class="btn-primary" href="tableau.pdf" download>Descargar guía PDF</a><a class="study-link" href="https://public.tableau.com/">Abrir Tableau Public</a></div>
+<p>En esta práctica se construirá un dashboard en Tableau Public (edición web) a partir de datos de accidentes de tránsito en el Perú. Se aprenderá a conectar una fuente CSV, distinguir dimensiones y medidas, crear visualizaciones, calcular indicadores y organizar un panel interactivo.</p>
+<h3>1.1. Objetivos de aprendizaje</h3>
+<ul>
+<li>Importar y revisar una fuente de datos CSV.</li>
+<li>Comprender dimensiones, medidas y agregaciones.</li>
+<li>Construir gráficos de líneas, barras y sectores.</li>
+<li>Aplicar filtros Top N y porcentajes del total.</li>
+<li>Crear indicadores clave de desempeño (KPI).</li>
+<li>Integrar hojas en un dashboard y activar acciones de filtro.</li>
+<li>Guardar y presentar el resultado.</li>
+</ul>
+<h3>1.2. Materiales</h3>
+<ul>
+<li>Tableau Public (edición web).</li>
+<li><a class="study-link" href="https://www.datosabiertos.gob.pe/dataset/accidentes-de-tr%C3%A1nsito-carreteras-organismo-supervisor-de-la-inversi%C3%B3n-en-infraestructura-0" target="_blank" rel="noopener">Accidentes de tránsito en carreteras · OSITRAN</a>. Descarga el CSV desde la Plataforma Nacional de Datos Abiertos.</li>
+<li>Computadora con navegador, conexión a Internet y cuenta de Tableau Public.</li>
+<li>Usa solo datos que puedas compartir públicamente.</li>
+</ul>
+<p>La fuente utilizada en la práctica contiene 32 211 filas y 16 campos. Los registros visibles abarcan 2019–2026.</p>
+</section>
+<section class="study-section" id="tema-2"><h2>2. Conexión a la fuente de datos</h2>
+<ol>
+<li>Ingresar a <a class="study-link" href="https://public.tableau.com/">Tableau Public</a> e iniciar sesión / crear una cuenta.</li>
+<li>Si es tu primer ingreso, completa los datos de función y país.</li>
+<li>Abrir la opción Crear una Creación web o visualización desde el perfil.</li>
+<li>En Archivos, subir el CSV descargado de OSITRAN.</li>
+<li>Revisar la vista previa, los encabezados y los tipos de datos.</li>
+<li>La versión de septiembre de 2026 tenía 32 211 filas y 16 campos. Si OSITRAN actualiza los datos, los totales pueden variar.</li>
+<li>Abrir Hoja 1 para comenzar la visualización.</li>
+</ol>
+<h3>2.1. Campos principales</h3>
+<div class="study-table"><table>
+<tr><td>Anio</td><td>Dimensión temporal discreta</td></tr>
+<tr><td>MES</td><td>Dimensión temporal</td></tr>
+<tr><td>Entidad Prestadora</td><td>Categoría de entidad</td></tr>
+<tr><td>Concesion</td><td>Categoría de concesión</td></tr>
+<tr><td>Siglas Concesion</td><td>Identificación de concesión</td></tr>
+<tr><td>Ruta</td><td>Categoría de ruta</td></tr>
+<tr><td>Tramo</td><td>Segmento vial</td></tr>
+<tr><td>Clima</td><td>Condición climática</td></tr>
+<tr><td>Tipo Accidente</td><td>Clasificación del accidente</td></tr>
+<tr><td>Tipo Causa Accidente</td><td>Clasificación de la causa</td></tr>
+<tr><td>Tipo Transporte</td><td>Categoría de transporte</td></tr>
+<tr><td>Tipo Vehiculo</td><td>Categoría de vehículo</td></tr>
+<tr><td>Tipo Via</td><td>Categoría de vía</td></tr>
+<tr><td>Cantidad Accidentes</td><td>Medida numérica</td></tr>
+<tr><td>Cantidad Afectados</td><td>Medida numérica</td></tr>
+<tr><td>Cantidad Vehiculos Involucrados</td><td>Medida numérica</td></tr>
+</table></div>
+</section>
+<section class="study-section" id="tema-3"><h2>3. Conceptos básicos de Tableau</h2>
+<p>Las dimensiones permiten agrupar o clasificar los registros. Las medidas representan valores cuantitativos que pueden agregarse. Una pastilla azul indica un campo discreto; una verde, un campo continuo.</p>
+<ul>
+<li><strong>Columnas:</strong> organiza los campos horizontalmente.</li>
+<li><strong>Filas:</strong> organiza los campos verticalmente.</li>
+<li><strong>Marcas:</strong> controla el tipo de gráfico, color, tamaño, etiqueta y detalle.</li>
+<li><strong>Filtros:</strong> limita los datos utilizados en una visualización.</li>
+</ul>
+</section>
+<section class="study-section" id="tema-4"><h2>4. Hoja 1: Evolución anual de accidentes</h2>
+<ol>
+<li>Abrir Hoja 1.</li>
+<li>Hacer doble clic en el nombre de la hoja y renombrarla <strong>Evolución anual de accidentes</strong>.</li>
+<li>En el panel Datos, localizar <strong>Anio</strong>.</li>
+<li>Si aparece como medida, hacer clic derecho y seleccionar Convertir en dimensión. Utilizarlo como campo discreto.</li>
+<li>Arrastrar <strong>Anio</strong> a Columnas.</li>
+<li>Arrastrar <strong>Cantidad Accidentes</strong> a Filas.</li>
+<li>Comprobar que la pastilla indique <strong>SUMA(Cantidad Accidentes)</strong>.</li>
+<li>En Marcas, abrir el desplegable Automático y seleccionar Línea.</li>
+<li>Comprobar que los años estén ordenados de menor a mayor.</li>
+<li>En Marcas, presionar Etiqueta y activar Mostrar etiquetas de marca. Si es necesario, arrastrar también Cantidad Accidentes a Etiqueta.</li>
+<li>Comprobar que los años estén ordenados de menor a mayor.</li>
+<li>Colocar vista completa.</li>
+</ol>
+<div class="study-table"><table>
+<tr><td>Columnas</td><td>Anio (discreto)</td></tr>
+<tr><td>Filas</td><td>SUMA(Cantidad Accidentes)</td></tr>
+<tr><td>Marcas</td><td>Línea</td></tr>
+<tr><td>Etiqueta</td><td>SUMA(Cantidad Accidentes)</td></tr>
+</table></div>
+<h3>4.1. Resultado observado</h3>
+<p>2025 presenta el mayor valor observado.</p>
+<a href="img-tableau/evolucion-anual-accidentes.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/evolucion-anual-accidentes.png" alt="Ampliar captura de Tableau · 4.1. Resultado observado"></a>
+</section>
+<section class="study-section" id="tema-5"><h2>5. Hoja 2: Top 10 tipos de accidentes</h2>
+<ol>
+<li>Presionar Nueva hoja de trabajo (icono de gráfico con signo + en la parte inferior).</li>
+<li>Arrastrar <strong>Tipo Accidente</strong> a Filas.</li>
+<li>Arrastrar <strong>Cantidad Accidentes</strong> a Columnas.</li>
+<li>En Marcas, seleccionar Barra o mantener Automático si ya muestra barras horizontales.</li>
+<li>Hacer clic derecho en la pastilla Tipo Accidente de Filas y seleccionar Ordenar.</li>
+<li>Elegir ordenar por Campo, orden Descendente, campo Cantidad Accidentes y agregación Suma.</li>
+<li>Arrastrar nuevamente <strong>Tipo Accidente</strong>, desde Datos, al recuadro Filtros.</li>
+<li>En la ventana del filtro, abrir la pestaña Superior.</li>
+<li>Seleccionar Por campo y configurar Superior, 10, Cantidad Accidentes, Suma.</li>
+<li>Presionar Aceptar.</li>
+<li>Opcionalmente, activar las etiquetas desde Marcas > Etiqueta.</li>
+<li>En el desplegable de ajuste de la barra superior, seleccionar Vista completa.</li>
+<li>Renombrar la hoja <strong>Top 10 tipos de accidentes</strong>.</li>
+</ol>
+<div class="study-table"><table>
+<tr><td>Área</td><td>Configuración</td></tr>
+<tr><td>Columnas</td><td>SUMA(Cantidad Accidentes)</td></tr>
+<tr><td>Filas</td><td>Tipo Accidente</td></tr>
+<tr><td>Marcas</td><td>Barra</td></tr>
+<tr><td>Orden</td><td>Descendente por suma de accidentes</td></tr>
+<tr><td>Filtro</td><td>Top 10 por suma de accidentes</td></tr>
+</table></div>
+<h3>5.1. Error frecuente: aparecen demasiadas barras</h3>
+<p>Vista completa no limita las categorías. Si aparecen cientos de etiquetas superpuestas, comprobar que Tipo Accidente esté realmente en Filtros y que la pestaña Superior esté configurada con 10. Si existe Acción (Anio), conservarla: corresponde a la interacción del dashboard y no sustituye al filtro Top 10.</p>
+<p>Si todavía aparece una barra de desplazamiento, aumentar la altura del gráfico en el dashboard o reducir el tamaño de las etiquetas.</p>
+<p>Los nombres de algunas categorías presentan variantes o problemas de escritura. No agruparlas automáticamente sin revisar su significado.</p>
+<a href="img-tableau/top10-tipos-accidente.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/top10-tipos-accidente.png" alt="Ampliar captura de Tableau · 5.1. Error frecuente: aparecen demasiadas barras"></a>
+</section>
+<section class="study-section" id="tema-6"><h2>6. Hoja 3: Top 5 causas de accidentes</h2>
+<ol>
+<li>Crear una nueva hoja de trabajo.</li>
+<li>Dejar Columnas y Filas vacías.</li>
+<li>En Marcas, abrir el desplegable Automático.</li>
+<li>Seleccionar <strong>Circular</strong>, no Círculo. Círculo produce marcas circulares y puede generar una visualización de burbujas; Circular permite crear sectores.</li>
+<li>Arrastrar <strong>Tipo Causa Accidente</strong> a Color.</li>
+<li>Arrastrar <strong>Cantidad Accidentes</strong> a Ángulo.</li>
+<li>Arrastrar otra vez <strong>Cantidad Accidentes</strong> a Etiqueta.</li>
+<li>Arrastrar <strong>Tipo Causa Accidente</strong> también a Etiqueta para mostrar el nombre de cada causa.</li>
+<li>Presionar Tamaño y aumentar el tamaño del gráfico con el control deslizante.</li>
+<li>Arrastrar <strong>Tipo Causa Accidente</strong> a Filtros.</li>
+<li>En Superior, seleccionar Por campo, Superior 5, Cantidad Accidentes y Suma.</li>
+<li>Presionar Aceptar.</li>
+</ol>
+<h3>6.1. Convertir las etiquetas a porcentajes</h3>
+<ol>
+<li>En Marcas, localizar la pastilla SUMA(Cantidad Accidentes) asociada a Etiqueta, identificada con el icono de texto.</li>
+<li>Abrir su menú o hacer clic derecho.</li>
+<li>Seleccionar Cálculo rápido de tabla > Porcentaje del total.</li>
+<li>Si el resultado no es correcto, abrir Editar cálculo de tabla y configurar el cálculo a través de Tipo Causa Accidente (Dimensiones específicas, seleccionando ese campo).</li>
+<li>Formatear el resultado como porcentaje con dos decimales, si fuera necesario.</li>
+<li>Mantener la medida original en Ángulo; el cálculo se aplica a la etiqueta.</li>
+<li>Renombrar la hoja <strong>Top 5 causas de accidentes</strong>.</li>
+</ol>
+<div class="study-table"><table>
+<tr><td>Marca</td><td>Campo</td></tr>
+<tr><td>Color</td><td>Tipo Causa Accidente</td></tr>
+<tr><td>Ángulo</td><td>SUMA(Cantidad Accidentes)</td></tr>
+<tr><td>Etiqueta</td><td>Tipo Causa Accidente y porcentaje del total</td></tr>
+<tr><td>Filtro</td><td>Top 5 por suma de accidentes</td></tr>
+</table></div>
+<h3>6.2. Interpretación correcta del porcentaje</h3>
+<p>En la práctica, el exceso de velocidad registra 17 040 accidentes y representa el 58,97 % del conjunto de las cinco causas principales. Respecto a los 44 997 accidentes de toda la fuente, representa aproximadamente el 37,87 %.</p>
+<p>El porcentaje del gráfico se calcula sobre las categorías que permanecen después del filtro Top 5. No debe confundirse con el porcentaje respecto a toda la fuente.</p>
+<p>Para aclararlo, hacer doble clic sobre el título del gráfico y escribir en una segunda línea, con fuente pequeña y gris:</p>
+<p>Porcentajes calculados únicamente sobre las cinco principales causas.</p>
+<a href="img-tableau/top5-causas-accidentes.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/top5-causas-accidentes.png" alt="Ampliar captura de Tableau · 6.2. Interpretación correcta del porcentaje"></a>
+</section>
+<section class="study-section" id="tema-7"><h2>7. Creación de indicadores KPI</h2>
+<p>Un KPI permite mostrar un valor agregado de forma destacada. Se crearán tres hojas independientes.</p>
+<h3>7.1. KPI — Total accidentes</h3>
+<ol>
+<li>Crear una nueva hoja.</li>
+<li>Dejar Filas y Columnas vacías.</li>
+<li>En Marcas, seleccionar Texto.</li>
+<li>Arrastrar <strong>Cantidad Accidentes</strong> a Texto o Etiqueta.</li>
+<li>Verificar que se utilice SUMA.</li>
+<li>Abrir Texto/Etiqueta y editar la fuente: tamaño grande, negrita y color azul.</li>
+<li>En Marcas > Texto/Etiqueta, buscar Alineación y seleccionar centrado horizontal y vertical si el editor web ofrece ambos controles. Si no aparecen, ajustar la hoja a Vista completa y comprobar el centrado dentro del contenedor del dashboard. No confundir la alineación del título con la del valor.</li>
+<li>En la barra superior, seleccionar Vista completa.</li>
+<li>Renombrar la hoja <strong>KPI - Total accidentes</strong>.</li>
+<li>Verificar el resultado: 44 997.</li>
+</ol>
+<a href="img-tableau/kpi-total-accidentes.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/kpi-total-accidentes.png" alt="Ampliar captura de Tableau · 7.1. KPI — Total accidentes"></a>
+<h3>7.2. KPI — Total afectados</h3>
+<ol>
+<li>Crear otra hoja.</li>
+<li>Seleccionar Texto en Marcas.</li>
+<li>Arrastrar <strong>Cantidad Afectados</strong> a Texto/Etiqueta.</li>
+<li>Confirmar la agregación SUMA.</li>
+<li>Aplicar fuente grande, negrita y color rojo; repetir la configuración de alineación del primer KPI.</li>
+<li>Seleccionar Vista completa.</li>
+<li>Renombrar <strong>KPI - Total afectados</strong>.</li>
+<li>Verificar el resultado: 95 943.</li>
+</ol>
+<a href="img-tableau/kpi-total-afectados.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/kpi-total-afectados.png" alt="Ampliar captura de Tableau · 7.2. KPI — Total afectados"></a>
+<h3>7.3. KPI — Vehículos involucrados</h3>
+<ol>
+<li>Crear otra hoja.</li>
+<li>Seleccionar Texto en Marcas.</li>
+<li>Arrastrar <strong>Cantidad Vehiculos Involucrados</strong> a Texto/Etiqueta.</li>
+<li>Confirmar SUMA.</li>
+<li>Aplicar fuente grande, negrita y color magenta o morado; repetir la configuración de alineación del primer KPI.</li>
+<li>Seleccionar Vista completa.</li>
+<li>Renombrar <strong>KPI - Vehículos involucrados</strong>.</li>
+<li>Verificar el resultado: 60 055.</li>
+</ol>
+<a href="img-tableau/kpi-vehiculos-involucrados.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/kpi-vehiculos-involucrados.png" alt="Ampliar captura de Tableau · 7.3. KPI — Vehículos involucrados"></a>
+</section>
+<section class="study-section" id="tema-8"><h2>8. Construcción del dashboard</h2>
+<h3>8.1. Crear el lienzo</h3>
+<p>En la edición web, utilizar los controles de Dashboard disponibles. Si una opción de formato no aparece, no buscarla en menús exclusivos de Desktop; ajustar mediante los controles de tamaño y contenedores disponibles.</p>
+<ol>
+<li>Presionar Nueva dashboard en la barra inferior (icono de panel con signo +).</li>
+<li>En el panel izquierdo, localizar Tamaño.</li>
+<li>Seleccionar Automático para adaptar el lienzo al espacio disponible.</li>
+<li>En Objetos, mantener seleccionada la opción Mosaico, no Flotante.</li>
+</ol>
+<h3>8.2. Agregar los KPI</h3>
+<ol>
+<li>Desde Hojas, arrastrar KPI - Total accidentes al lienzo.</li>
+<li>Arrastrar KPI - Total afectados al borde derecho del primer KPI.</li>
+<li>Esperar a que aparezca una zona sombreada vertical y soltar.</li>
+<li>Arrastrar KPI - Vehículos involucrados al borde derecho del segundo KPI.</li>
+<li>Comprobar que los tres indicadores queden en una misma fila.</li>
+<li>Si se utiliza un contenedor horizontal, abrir su menú y seleccionar Distribuir contenido uniformemente para igualar sus anchos.</li>
+</ol>
+<h3>8.3. Agregar el gráfico anual</h3>
+<ol>
+<li>Arrastrar Evolución anual de accidentes desde Hojas al borde inferior de la fila de KPI.</li>
+<li>Esperar una zona sombreada horizontal que abarque los tres indicadores.</li>
+<li>Soltar la hoja.</li>
+<li>Arrastrar la separación entre los KPI y el gráfico hacia arriba para reducir la altura de los indicadores.</li>
+</ol>
+<h3>8.4. Agregar los gráficos inferiores</h3>
+<ol>
+<li>Arrastrar Top 10 tipos de accidentes debajo del gráfico anual.</li>
+<li>Arrastrar Top 5 causas de accidentes hacia el borde derecho del gráfico de barras.</li>
+<li>Esperar la zona sombreada vertical y soltar.</li>
+<li>Ajustar la separación entre el gráfico anual y los inferiores para darles suficiente altura.</li>
+<li>Seleccionar cada gráfico y comprobar su ajuste de visualización. Usar Vista completa cuando sea adecuado.</li>
+<li>Mantener la leyenda de causas a la derecha o reubicarla cerca del gráfico circular.</li>
+</ol>
+<h3>8.5. Distribución final esperada</h3>
+<a href="img-tableau/dashaboard1.png"><img loading="lazy" style="width:100%;margin-top:20px" src="img-tableau/dashaboard1.png" alt="Ampliar captura de Tableau · 8.5. Distribución final esperada"></a>
+<h3>8.6. Agregar y formatear el título</h3>
+<ol>
+<li>En la parte inferior del panel Dashboard, activar Mostrar título de dashboard.</li>
+<li>Hacer doble clic sobre el título.</li>
+<li>Escribir <strong>Análisis de accidentes de tránsito en el Perú | 2019–2026</strong>.</li>
+<li>Aplicar negrita, tamaño adecuado y alineación centrada.</li>
+<li>Editar los títulos de las hojas para mantener una jerarquía visual coherente.</li>
+<li>Agregar la aclaración del porcentaje del Top 5 al título del gráfico circular.</li>
+</ol>
+</section>
+<section class="study-section" id="tema-9"><h2>9. Interactividad básica: usar el gráfico anual como filtro</h2>
+<ol>
+<li>En el dashboard, seleccionar el gráfico Evolución anual de accidentes.</li>
+<li>Localizar la barra de herramientas que aparece en el borde del objeto.</li>
+<li>Presionar el icono de embudo <strong>Usar como filtro</strong>.</li>
+<li>Seleccionar el punto correspondiente a 2022.</li>
+<li>Comprobar que los KPI y las otras visualizaciones se actualicen. El KPI de accidentes debería mostrar 5 958 si el filtro se aplica correctamente.</li>
+<li>Hacer clic en un espacio vacío del gráfico o deseleccionar el punto para recuperar todos los datos, según la configuración de la acción.</li>
+<li>Si alguna hoja no responde, ir a Dashboard > Acciones, editar la acción de filtro y revisar las hojas de origen y destino. Configurar la ejecución al seleccionar y Mostrar todos los valores al borrar la selección.</li>
+</ol>
+</section>
+<section class="study-section" id="tema-10"><h2>10. Guardar y publicar en Tableau Public</h2>
+<ol>
+<li>En el editor web, seleccionar Publicar o Guardar, según el estado del libro.</li>
+<li>Asignar un nombre descriptivo, por ejemplo <strong>Accidentes de tránsito en el Perú 2019–2026</strong>.</li>
+<li>Confirmar la publicación y esperar a que termine.</li>
+<li>Abrir el libro publicado desde el perfil de Tableau Public.</li>
+<li>Comprobar los gráficos, los tres KPI y la acción de filtro por año en la vista publicada.</li>
+<li>Usar Compartir (Share) para copiar el enlace público.</li>
+<li>Abrir el enlace en otra ventana para comprobar que se visualice correctamente sin depender de la sesión de edición.</li>
+<li>Para modificar el trabajo, regresar al libro y abrir la opción de edición web, si está disponible para el propietario.</li>
+</ol></section></article></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo"><span class="logo-red">ERHOS</span><span class="logo-white">TECH</span></span>
+          <p>Soluciones tecnológicas a medida para emprendedores y empresas en Lima, Perú.</p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@erhostech" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="/contacto.html#whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="sobre-mi">Sobre mí</a></li>
+            <li><a href="proceso">Proceso</a></li>
+            <li><a href="proyectos">Proyectos</a></li>
+            <li><a href="contacto">Contacto</a></li>
+            <li><a href="politica-privacidad">Política de privacidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto directo</h4>
+          <a href="/contacto.html#whatsapp"><i class="fab fa-whatsapp"></i> Erhos Tech</a>
+          <a href="https://www.tiktok.com/@erhostech" target="_blank"><i class="fab fa-tiktok"></i> @ErhosTech</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Erhos Tech · Lima, Perú · Todos los derechos reservados</p>
+        <a href="politica-privacidad">Política de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
