@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="es-419">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad de Finger Leap | Erhos Tech</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .logo {font-size:1.25rem;font-weight:800}
+    .nav-container {gap:8px;justify-content:space-between}
+    .page-hero p {color:#ddd}
+    .page-hero h1 {font-size:clamp(2rem,5vw,4rem);letter-spacing:-.03em}
+    article {max-width:760px;margin:auto;padding:32px 6% 64px;box-sizing:content-box;line-height:1.7;font-size:1.08rem}
+    article h2 {font-size:1.45rem;margin:2rem 0 .7rem;letter-spacing:normal;line-height:1.25}
+    article p + p {margin-top:.8rem}
+    article a, footer a {text-decoration:underline;text-underline-offset:3px}
+    article a {color:var(--rojo-dark)}
+    article nav {display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
+    aside {background:var(--gris1);padding:18px;border-left:4px solid var(--rojo)}
+    [id] {scroll-margin-top:90px}
+    footer {background:black;color:white;text-align:center;padding:32px 16px}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header id="header">
+    <nav class="nav-container" aria-label="Principal">
+      <a href="/" class="logo"><img src="/img/logo.png" alt="" class="logo-img"><span class="logo-red">ERHOS</span><span class="logo-white">TECH</span></a>
+      <ul class="nav-links" id="menu">
+        <li><a href="/" class="nav-link">Inicio</a></li>
+        <li><a href="/sobre-mi.html" class="nav-link">Sobre mí</a></li>
+        <li><a href="/proceso.html" class="nav-link">Proceso</a></li>
+        <li><a href="/proyectos.html" class="nav-link">Proyectos</a></li>
+        <li><a href="/ayuda-universitaria.html" class="nav-link">Ayuda universitaria</a></li>
+        <li><a href="/contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-tag">Finger Leap · Android</span>
+        <h1>Política de privacidad</h1>
+        <p>Información para las familias · Actualizada el <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
+      </div>
+    </div>
+    <article>
+      <nav aria-label="En esta página">
+        <a href="#juego">El juego</a><a href="#servicios">Anuncios y compras</a>
+        <a href="#familias">Borrar datos</a><a href="#web">La web</a>
+      </nav>
+      <aside><strong>Borrador para revisión.</strong> Falta confirmar el responsable que figura en Google Play, el correo público de privacidad, los plazos de conservación y el proceso de eliminación.</aside>
+      <h2 id="juego">¿Qué recuerda el juego?</h2>
+      <p>Finger Leap (pe.erhostech.fingerleap) es un juego de plataformas para Android pensado también para menores de 13 años. En la versión revisada, los anuncios y las compras están desactivados.</p>
+      <p>El juego guarda en el dispositivo los niveles jugados y desbloqueados, las estrellas y los mejores tiempos. Así puedes retomar la partida y comparar tus resultados. También recuerda el idioma, el volumen de música y efectos, y si ya viste la historia o la ayuda.</p>
+      <p>Estos datos se guardan con <a href="https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PlayerPrefs.html">PlayerPrefs de Unity</a>, que no cifra las preferencias. Permanecen hasta que se reemplazan o se borran. Todavía debemos comprobar qué información técnica puede enviar la versión final de Unity, incluidos los diagnósticos de errores.</p>
+      <h2 id="servicios">¿Qué cambiaría si se activan los anuncios?</h2>
+      <p>Se prevé mostrar anuncios de Google AdMob entre niveles, después de completar los niveles 1 al 13. No se mostrarían al terminar el nivel 14.</p>
+      <p>Para mostrar anuncios, medir su funcionamiento y detectar fraude, Google podría recibir la dirección IP, información sobre interacciones y errores e identificadores permitidos por la configuración. La IP puede indicar la ubicación aproximada. Consulta los <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">datos que trata AdMob</a>.</p>
+      <p>Se ha previsto solicitar tratamiento infantil y anuncios de clasificación G. La herramienta de privacidad de Google se configura para usuarios por debajo de la edad de consentimiento. Estos ajustes por sí solos no equivalen al permiso de un padre, madre o tutor.</p>
+      <h2>¿Cómo funcionaría la compra para quitar anuncios?</h2>
+      <p>Se planea ofrecer una compra única y opcional a través de Google Play. Para comprobarla o restaurarla, el juego enviaría por HTTPS un código de compra a un servicio previsto en Google Cloud Run. El servicio consultaría a Google Play y guardaría en Firestore una huella del código (SHA-256) y el estado de la compra. Esa huella permite reconocer la misma compra.</p>
+      <p>El despliegue del servicio aún no se ha confirmado. Esta página no procesa pagos ni valida compras. Más información sobre la <a href="https://developer.android.com/google/play/billing/security">verificación con Google Play</a>.</p>
+      <h2 id="familias">¿Cómo pueden las familias borrar los datos?</h2>
+      <p>Para reiniciar el juego, abre Ajustes en Android, busca Finger Leap en Aplicaciones y elige Almacenamiento y luego Borrar datos. Los nombres varían según el teléfono. Se perderán el progreso y las preferencias locales. Esto no elimina registros externos ni el historial de Google Play.</p>
+      <p>Si eres madre, padre o tutor, podrás consultar o solicitar la eliminación de datos externos por el canal de privacidad pendiente de confirmar. Indica el nombre del juego y qué necesitas. Evita enviar datos personales del menor, contraseñas o códigos de compra.</p>
+      <p>Para atender consultas se usarían la dirección de respuesta y el contenido del mensaje. Falta precisar quién recibe estas consultas, cómo se verifica una solicitud y cuánto tiempo se conservan los mensajes, los registros técnicos y los datos de validación.</p>
+      <h2 id="web">¿Qué ocurre al visitar esta página?</h2>
+      <p>El servidor recibe la dirección IP y la ruta solicitada para entregar la página. Queda por confirmar cuánto tiempo conserva los registros de acceso. Esta página no incorpora formularios, cookies propias ni herramientas de analítica. Al abrir enlaces externos se aplican las políticas de cada sitio.</p>
+      <p>Consulta la <a href="/politica-privacidad.html">política de privacidad del sitio web</a> para conocer las prácticas del resto de la web.</p>
+      <h2>Cambios en esta política</h2>
+      <p>Cuando cambie el uso de los datos, actualizaremos esta página y la fecha que aparece al inicio. Puedes consultar las <a href="https://support.google.com/googleplay/android-developer/answer/9893335?hl=es">políticas de Google Play para familias</a>.</p>
+    </article>
+  </main>
+  <footer>Erhos Tech · <a href="/">Volver al inicio</a></footer>
+  <script>
+    const button = document.querySelector('.hamburger');
+    const menu = document.querySelector('#menu');
+    function toggleMenu(open) {
+      button.setAttribute('aria-expanded', String(open));
+      button.classList.toggle('open', open);
+      menu.classList.toggle('open', open);
+    }
+    button.onclick = () => toggleMenu(!menu.classList.contains('open'));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.classList.contains('open')) {
+        toggleMenu(false);
+        button.focus();
+      }
+    });
+  </script>
+</body>
+</html>
