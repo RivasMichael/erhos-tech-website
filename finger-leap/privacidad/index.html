@@ -41,32 +41,37 @@
       <div class="container">
         <span class="section-tag">Finger Leap · Android</span>
         <h1>Política de privacidad</h1>
-        <p>Información para las familias · Actualizada el <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
+        <p>Información para las familias · Actualizada el <time datetime="2026-12-28">28 de diciembre de 2026</time></p>
       </div>
     </div>
     <article>
       <nav aria-label="En esta página">
-        <a href="#juego">El juego</a><a href="#servicios">Anuncios y compras</a>
+        <a href="#juego">El juego</a><a href="#servicios">Anuncios</a>
         <a href="#familias">Borrar datos</a><a href="#web">La web</a>
       </nav>
       <h2>Responsable y contacto</h2>
       <p>Erhos Tech es la marca responsable de Finger Leap. Para consultas sobre el juego o la privacidad de tu familia, escribe a <a href="mailto:erhos1402@gmail.com">erhos1402@gmail.com</a>.</p>
       <h2 id="juego">¿Qué recuerda el juego?</h2>
-      <p>Finger Leap (pe.erhostech.fingerleap) es un juego de plataformas para Android dirigido a personas de 6 años en adelante, incluidos niños de 6 a 12 años. Esta política cubre tanto las versiones sin monetización como la versión con anuncios y una compra opcional para quitarlos. Las funciones de publicidad y compra solo se aplican cuando están habilitadas.</p>
+      <p>Finger Leap (pe.erhostech.fingerleap) es un juego de plataformas gratuito para Android, dirigido a personas de 6 años en adelante, incluidos niños de 6 a 12 años. Puedes jugar sin registrarte ni iniciar sesión. Los anuncios de Google AdMob son la única fuente de ingresos del juego.</p>
       <p>El juego guarda en el dispositivo los niveles jugados y desbloqueados, las estrellas y los mejores tiempos. Así puedes retomar la partida y comparar tus resultados. También recuerda el idioma, el volumen de música y efectos, y si ya viste la historia o la ayuda.</p>
       <p>Estos datos se guardan con <a href="https://docs.unity3d.com/6000.0/Documentation/ScriptReference/PlayerPrefs.html">PlayerPrefs de Unity</a>, que no cifra las preferencias. Permanecen hasta que se reemplazan o se borran.</p>
       <h2>Diagnósticos de Unity</h2>
       <p>El juego usa el motor Unity con los diagnósticos del motor habilitados. Para detectar fallos y mejorar la estabilidad, Unity puede recibir información técnica sobre errores y un identificador propio de la instalación. Según la <a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">documentación de Unity Diagnostics</a>, el plazo predeterminado de conservación de datos personales es de 90 días. Para pedir acceso o eliminación, escribe a Erhos Tech. La solicitud se puede tramitar desde el panel de Unity.</p>
       <h2 id="servicios">¿Cómo funcionan los anuncios?</h2>
-      <p>En la versión con publicidad, Google AdMob puede mostrar anuncios entre niveles, después de completar los niveles 1 al 13. No se muestran al terminar el nivel 14. El juego solicita a Google tratamiento infantil y clasificación G para todos los jugadores, sin solicitar anuncios personalizados. También indica a la herramienta de privacidad de Google que el usuario está por debajo de la edad de consentimiento. Estos ajustes no sustituyen el permiso de un adulto cuando sea necesario.</p>
-      <p>Para mostrar anuncios, medir su rendimiento y detectar fraude, Google puede recibir la dirección IP, interacciones con anuncios, diagnósticos e identificadores permitidos por la configuración. La IP puede indicar la ubicación aproximada. Google gestiona esos datos según sus <a href="https://policies.google.com/technologies/retention?hl=es">plazos de conservación</a>. Consulta los <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">datos que trata AdMob</a>.</p>
-      <h2>¿Qué pasa si compras la opción de quitar anuncios?</h2>
-      <p>En las versiones con compras, un adulto puede hacer un pago único y opcional mediante Google Play. Para verificar o restaurar la compra, el juego envía un código de compra por HTTPS al servicio de verificación de Erhos Tech, que consulta a Google Play.</p>
-      <p>El diseño de este servicio utiliza Google Cloud Run y guarda en Firestore una huella del código (SHA-256) y el estado de la compra. Este registro permite reconocer la compra al reinstalar el juego y detectar cancelaciones. Su conservación está vinculada a la necesidad de verificar y restaurar el beneficio, gestionar reclamos y cumplir obligaciones legales. Google Play administra su propio historial de transacciones.</p>
-      <p>Esta página no procesa pagos ni valida compras. Consulta cómo funciona la <a href="https://developer.android.com/google/play/billing/security">verificación con Google Play</a>.</p>
+      <p>Finger Leap puede mostrar anuncios de Google AdMob entre niveles. Para todos los jugadores, el juego solicita <a href="https://developers.google.com/admob/unity/targeting?hl=es">tratamiento infantil (CHILD) y una clasificación máxima de contenido G</a>. Los anuncios no se personalizan según el comportamiento del jugador ni se usan sus visitas anteriores para volver a dirigirle publicidad.</p>
+      <p>En Unity hemos configurado el juego para quitar el permiso de Android <code>AD_ID</code>, que permite acceder al identificador publicitario. Esta medida no excluye otros identificadores que el SDK pueda tratar según su configuración.</p>
+      <h2>¿Qué datos trata AdMob y para qué?</h2>
+      <p>El componente de publicidad de Google (SDK de Google Mobile Ads) puede recopilar y compartir con Google los siguientes datos:</p>
+      <p><strong>Ubicación aproximada.</strong> Google puede estimar la zona general del dispositivo a partir de su dirección IP.</p>
+      <p><strong>Interacciones en la aplicación.</strong> Por ejemplo, el inicio del juego, los toques en anuncios y las visualizaciones de vídeos.</p>
+      <p><strong>Registros de fallas y diagnósticos.</strong> Pueden incluir informes de cierres inesperados, tiempos de inicio y datos sobre bloqueos del juego.</p>
+      <p><strong>Identificadores del dispositivo u otros identificadores.</strong> Los que correspondan según la configuración del SDK, el dispositivo y las restricciones aplicables al público infantil.</p>
+      <p>Estos datos se utilizan para elaborar estadísticas, mostrar anuncios y medir su rendimiento, proteger la seguridad del servicio, comprobar el cumplimiento de las políticas publicitarias y prevenir el fraude.</p>
+      <p>El SDK publicitario cifra los datos en tránsito mediante TLS. Google conserva los datos durante periodos que dependen de su tipo y finalidad. Consulta la <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=es">información sobre los datos del SDK</a> y los <a href="https://policies.google.com/technologies/retention?hl=es">criterios de conservación de Google</a>.</p>
       <h2 id="familias">¿Cómo pueden las familias borrar los datos?</h2>
-      <p>Para reiniciar el juego, abre Ajustes en Android, busca Finger Leap en Aplicaciones y elige Almacenamiento y luego Borrar datos. Los nombres varían según el teléfono. Se perderán el progreso y las preferencias locales. Esto no elimina registros externos ni el historial de Google Play.</p>
-      <p>Si eres madre, padre o tutor, puedes escribir al correo de Erhos Tech indicado arriba para consultar qué datos se conservan o pedir su eliminación. Indica el nombre del juego y qué necesitas. Evita enviar datos personales del menor, contraseñas o códigos de compra.</p>
+      <p>Para borrar el progreso y las preferencias locales, abre Ajustes en Android y selecciona Aplicaciones, Finger Leap, Almacenamiento y Borrar datos. Los nombres pueden variar según el teléfono. Esta acción reinicia la partida y no borra los datos que ya hayan recibido Unity o Google.</p>
+      <p>Para consultar qué datos conserva Erhos Tech, pedir acceso o solicitar su eliminación, escribe a <a href="mailto:erhos1402@gmail.com">erhos1402@gmail.com</a>. Si eres madre, padre o tutor, puedes hacerlo en nombre del menor. Indica «Finger Leap» y qué datos quieres consultar o borrar, por ejemplo, los diagnósticos de Unity. Evita enviar datos personales del menor o contraseñas.</p>
+      <p>Si tu consulta se refiere a datos que gestiona Google, también puedes consultar las <a href="https://policies.google.com/privacy?hl=es#infochoices">opciones de privacidad y eliminación de Google</a>. Erhos Tech no puede borrar directamente los registros que controla Google.</p>
       <p>Erhos Tech utiliza tu dirección de correo y el contenido del mensaje para responder y dar seguimiento a tu solicitud. No hay un plazo fijo de borrado automático de estos mensajes. Para solicitar su eliminación, escribe desde la misma dirección cuando sea posible. Para proteger los datos de tu familia, podemos pedir información adicional mínima para verificar la solicitud. Te informaremos si algún registro debe conservarse por una obligación legal o para atender un reclamo.</p>
       <h2 id="web">¿Qué ocurre al visitar esta página?</h2>
       <p>Esta página se aloja en <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>. Al visitarla, GitHub recibe la ruta solicitada y registra la dirección IP por seguridad, incluso si no inicias sesión. GitHub gestiona estos registros según su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">política de privacidad</a>. Esta página no incorpora formularios, cookies propias ni herramientas de analítica. Al abrir enlaces externos se aplican las políticas de cada sitio.</p>
