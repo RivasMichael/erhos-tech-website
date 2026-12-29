@@ -27,7 +27,7 @@ function showRobot() {
     score += delta;
   }
   const change = delta > 0 ? '+' + delta : delta;
-  robotOutput.textContent = `Nivel ${level} · ${type} (${change}). Puntaje acumulado: ${score}. Recompensas: ${counts.recompensa}. Trampas: ${counts.trampa}. Caminos normales: ${counts.normal}.`;
+  robotOutput.textContent = `Nivel ${level} - ${type} (${change}). Puntaje acumulado: ${score}. Recompensas: ${counts.recompensa}. Trampas: ${counts.trampa}. Caminos normales: ${counts.normal}.`;
 }
 
 robotLevel.addEventListener('input', showRobot);
