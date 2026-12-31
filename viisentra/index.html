@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIisentra - Extraer imágenes de un video en Windows - Erhos Tech</title>
+<meta name="description" content="Extrae fotogramas de un video en tu PC. Elige cuántos PNG quieres y guarda una carpeta y un ZIP sin subir tu video. Descarga gratuita para Windows x64.">
+<link rel="canonical" href="https://erhostech.com/viisentra/">
+<link rel="icon" href="fotograma.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff8f1;background:#191410;font:17px/1.6 system-ui,sans-serif}main,nav,footer{width:min(92%,980px);margin:auto}nav,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:14px;flex-wrap:wrap}a{color:#ffd194;text-underline-offset:4px}nav a{text-decoration:none}nav strong{color:white;letter-spacing:.08em}nav b{color:#ff6258}header{border-radius:22px;padding:clamp(24px,5vw,60px);background:linear-gradient(100deg,#24180efc,#291507dc),url(madera.png) center/cover;border:1px solid #815936}header img{width:70px}h1{font-size:clamp(42px,8vw,78px);line-height:1;margin:16px 0;letter-spacing:-.045em}h2{line-height:1.2;font-size:27px}p,li{color:#e4d8ca;max-width:68ch}.download{display:inline-block;background:#ffd394;color:#271708;font-weight:750;text-decoration:none;border-radius:14px;padding:14px 24px;margin:12px 0}.download:hover{background:#ffe7c6}small{display:block;color:#ebd3b8}section{padding:22px 4%;border-bottom:1px solid #554332}li{padding:4px}summary{cursor:pointer;color:#ffd194}code{overflow-wrap:anywhere;font-size:14px}footer{font-size:15px}
+</style>
+</head>
+<body>
+<nav><a href="/"><strong><b>ERHOS</b> TECH</strong></a><a href="/proyectos">Todos los proyectos</a></nav>
+<main>
+<header>
+<img src="fotograma.ico" alt="">
+<h1>VIisentra</h1>
+<h2>Convierte un video en imágenes PNG</h2>
+<p>Elige cuántas capturas quieres. VIisentra las reparte a lo largo del video y guarda las imágenes en una carpeta y en un ZIP. El video original se queda en tu PC.</p>
+<a class="download" href="VIisentra-Setup.exe" download>Descargar para Windows x64</a>
+<small>Beta 1.0.0 - Windows 10 y 11 de 64 bits - Gratis</small>
+</header>
+<section>
+<h2>Antes de instalar</h2>
+<p>Abre <strong>VIisentra-Setup.exe</strong> y pulsa <strong>Instalar</strong>. El instalador descarga unos 125 MB desde Microsoft, Python y PyPI. Reserva 500 MB libres para la instalación, además del espacio para tus imágenes. Después puedes trabajar sin internet.</p>
+<p>El instalador aún no tiene firma digital. Windows puede mostrar un aviso de editor desconocido. Mantén activas las protecciones del equipo.</p>
+<details><summary>Comprobar la descarga con SHA-256</summary>
+<p>En CMD, desde la carpeta de descarga, ejecuta <code>certutil -hashfile VIisentra-Setup.exe SHA256</code> y compara el resultado con este valor. Si difiere, descarta el archivo.</p><code>8077eff66d4a6b253ae15a13c94195a5c15f881d49fcad7b266ba5abc2f5ec85</code></details>
+</section>
+<section>
+<h2>Cómo obtener 100 fotos de una grabación</h2>
+<ol>
+<li>Abre VIisentra y selecciona un MP4, MOV, AVI, MKV o WebM. La compatibilidad depende del códec.</li>
+<li>Espera a que termine el conteo. Si hay al menos 100 fotogramas, escribe <strong>100</strong>.</li>
+<li>Usa <strong>Cambiar carpeta</strong> para elegir el destino o conserva la ubicación del video.</li>
+<li>Pulsa <strong>Generar PNG y ZIP</strong>. Al terminar, <strong>Ver ZIP en carpeta</strong> te lleva al resultado.</li>
+</ol>
+<p>En videos largos el conteo puede tardar. El tiempo restante es una estimación de cada etapa. Si cancelas la extracción, puede quedar una carpeta parcial.</p>
+</section>
+<section><h2>¿Qué se guarda en el ZIP?</h2>
+<p>Solo las imágenes. Para una grabación llamada boda.mp4 obtendrás la carpeta boda_frames y el archivo boda_frames.zip. Necesitas espacio para ambas copias.</p>
+<details><summary>Cómo quitar VIisentra</summary><p>Cierra la aplicación. Si guardaste fotos dentro de la carpeta de instalación, muévelas antes a otra ubicación. Quita el acceso directo y la carpeta <code>%LOCALAPPDATA%\Programs\Erhos Tech\VIisentra-1.0.0</code>.</p></details>
+</section>
+</main>
+<footer><span>Erhos Tech - VIisentra</span><a href="/contacto">Ayuda y comentarios</a></footer>
+</body></html>
